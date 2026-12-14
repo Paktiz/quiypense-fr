@@ -1,0 +1,29 @@
+# Secrets : jamais committés (dépôt public)
+.env
+.env.*
+!.env.example
+*.secret
+*.secret.*
+*.key
+*.pem
+credentials*.json
+.mcp.json
+.claude/settings.local.json
+
+# Outillage local
+node_modules/
+*.log
+
+# Sources lourdes : hors dépôt, seuls les fichiers servis par le site y vont
+*.mov
+*.zip
+*.psd
+*.sketch
+
+# OS et éditeurs
+.DS_Store
+**/.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
